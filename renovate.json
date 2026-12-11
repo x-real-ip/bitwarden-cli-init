@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>x-real-ip/github-actions:renovate-preset"],
+  "packageRules": [
+    {
+      "description": "The base image is node:alpineX.Y (latest node on that Alpine release).",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["node"],
+      "versioning": "regex:^alpine(?<major>\\d+)\\.(?<minor>\\d+)$"
+    }
+  ]
+}
